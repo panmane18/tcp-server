@@ -1,1 +1,23 @@
-# tcp-server
+Multi-threaded TCP Server
+===
+
+This codebase demonstartes multi-threaded tcp server in Java.
+For detailed explanation please refer to the following video
+
+- https://youtu.be/f9gUFy-9uCM
+
+## How to Run
+
+```
+$ javac MultiThreadedTCPServer.java 
+$ java MultiThreadedTCPServer
+```
+
+Fire the following commands on another terminal to simulate
+multiple concurrent requests.
+
+```
+$ curl http://localhost:1729 &
+$ curl http://localhost:1729 &
+$ curl http://localhost:1729 &
+```
